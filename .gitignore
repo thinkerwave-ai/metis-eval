@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/external/
+outputs/figures/
+.DS_Store

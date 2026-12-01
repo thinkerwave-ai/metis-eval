@@ -1,0 +1,22 @@
+{
+  "generated": "2026-12-01",
+  "note": "Arms that exist in some splits of a setting but not in others, or settings with no results. Not re-run (GEPA runs take hours). paper_tables.py reads this file: every comparison that involves one of these arms uses only the splits where all compared arms exist (common splits), and marks the row. Arms that were never part of a setting's design (e.g. no TP on TeleLogs open-model free-format runs, no A0 in -opt5 files, no T in the fixed-format TeleLogs Qwen3/DeepSeek settings) are not listed.",
+  "missing": [
+    {"task": "rca", "worker": "qwen3-free", "setting": "TeleLogs / Qwen3 (free format)", "arm": "G", "splits": [23],
+     "reason": "Removed in the TLS-error audit (invalid_tls) and never refilled."},
+    {"task": "rca", "worker": "qwen3-free", "setting": "TeleLogs / Qwen3 (free format)", "arm": "GT", "splits": [23],
+     "reason": "Removed in the TLS-error audit (invalid_tls) and never refilled."},
+    {"task": "vuln", "worker": "kimi-free", "setting": "CTI-Bench / Kimi K2 (free format)", "arm": "G", "splits": [7],
+     "reason": "Removed in the TLS-error audit (invalid_tls) and never refilled."},
+    {"task": "vuln", "worker": "kimi-free", "setting": "CTI-Bench / Kimi K2 (free format)", "arm": "GT", "splits": [7, 23],
+     "reason": "Split 7: TLS audit, not refilled. Split 23: GT training spend in the ledger but no test results (run aborted)."},
+    {"task": "medcalc", "worker": "qwen3-free", "setting": "MedCalc / Qwen3 (free format)", "arm": "GT", "splits": [11, 23],
+     "reason": "Could not be rerun (already disclosed in the paper)."},
+    {"task": "rca", "worker": "deepseek", "setting": "TeleLogs / DeepSeek (fixed format; no T arm)", "arm": "G", "splits": [23],
+     "reason": "Removed in the TLS-error audit (invalid_tls) and never refilled."},
+    {"task": "rca", "worker": "deepseek", "setting": "TeleLogs / DeepSeek (fixed format; no T arm)", "arm": "GT", "splits": [23],
+     "reason": "Removed in the TLS-error audit (invalid_tls) and never refilled."},
+    {"task": "cnli", "worker": "kimi-free", "setting": "ContractNLI / Kimi K2 (free format)", "arm": "*", "splits": [7, 11, 23],
+     "reason": "Setting abandoned: the three result files have empty arms (no results for any arm)."}
+  ]
+}

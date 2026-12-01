@@ -1,0 +1,143 @@
+{
+ "note": "Precomputed by the private copy of paper_posthoc.py (it needs the evolved instructions and the case inputs, neither of which is released). The matching 8-word sequences and numbers are withheld because they are fragments of evolved instructions; file, arm and count are kept.",
+ "instructions": 177,
+ "with_shared_8gram": [
+  {
+   "file": "cnli_deepseek-free_seed23",
+   "arm": "GT",
+   "n": 4
+  },
+  {
+   "file": "cnli_gpt41mini-free_seed23",
+   "arm": "T",
+   "n": 2
+  },
+  {
+   "file": "cnli_gpt41mini-free_seed23",
+   "arm": "GT",
+   "n": 4
+  },
+  {
+   "file": "cnli_haiku-free_seed7",
+   "arm": "T",
+   "n": 2
+  },
+  {
+   "file": "cnli_haiku-free_seed7",
+   "arm": "GT",
+   "n": 6
+  },
+  {
+   "file": "cnli_qwen3-free-rep3_seed23",
+   "arm": "T",
+   "n": 1
+  },
+  {
+   "file": "vuln_deepseek-free_seed23",
+   "arm": "GT",
+   "n": 7
+  },
+  {
+   "file": "vuln_deepseek-free_seed7",
+   "arm": "GT",
+   "n": 6
+  },
+  {
+   "file": "vuln_gpt41mini-free_seed23",
+   "arm": "GT",
+   "n": 1
+  },
+  {
+   "file": "vuln_gpt41mini-free_seed7",
+   "arm": "T",
+   "n": 4
+  },
+  {
+   "file": "vuln_gpt41mini-free_seed7",
+   "arm": "GT",
+   "n": 5
+  },
+  {
+   "file": "vuln_haiku-free_seed11",
+   "arm": "GT",
+   "n": 1
+  },
+  {
+   "file": "vuln_haiku-free_seed23",
+   "arm": "GT",
+   "n": 4
+  },
+  {
+   "file": "vuln_haiku-free_seed7",
+   "arm": "GT",
+   "n": 5
+  },
+  {
+   "file": "vuln_kimi-free_seed11",
+   "arm": "GT",
+   "n": 1
+  },
+  {
+   "file": "vuln_kimi-free_seed7",
+   "arm": "T",
+   "n": 5
+  },
+  {
+   "file": "vuln_qwen3-free_seed11",
+   "arm": "GT",
+   "n": 1
+  },
+  {
+   "file": "vuln_qwen3-free_seed23",
+   "arm": "GT",
+   "n": 6
+  }
+ ],
+ "with_shared_number": [
+  {
+   "file": "medcalc_gpt41mini-free_seed11",
+   "arm": "GT",
+   "n_listed": 3
+  },
+  {
+   "file": "medcalc_haiku-free_seed11",
+   "arm": "T",
+   "n_listed": 1
+  },
+  {
+   "file": "medcalc_haiku-free_seed11",
+   "arm": "GT",
+   "n_listed": 1
+  },
+  {
+   "file": "medcalc_qwen3-free_seed11",
+   "arm": "T",
+   "n_listed": 1
+  },
+  {
+   "file": "rca_deepseek_seed7",
+   "arm": "GT",
+   "n_listed": 1
+  },
+  {
+   "file": "rca_haiku_seed23",
+   "arm": "GT",
+   "n_listed": 1
+  },
+  {
+   "file": "rca_haiku_seed7",
+   "arm": "GT",
+   "n_listed": 5
+  },
+  {
+   "file": "rca_qwen3-free_seed7",
+   "arm": "TC",
+   "n_listed": 1
+  },
+  {
+   "file": "rca_qwen3_seed23",
+   "arm": "GT",
+   "n_listed": 1
+  }
+ ]
+}
